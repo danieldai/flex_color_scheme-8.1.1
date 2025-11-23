@@ -5749,6 +5749,7 @@ class FlexColorScheme with Diagnosticable {
   static VisualDensity defaultComfortablePlatformDensity(
       TargetPlatform platform) {
     switch (platform) {
+      case TargetPlatform.ohos:
       case TargetPlatform.android:
       case TargetPlatform.iOS:
       case TargetPlatform.fuchsia:
@@ -7233,6 +7234,7 @@ class FlexColorScheme with Diagnosticable {
         case TargetPlatform.iOS:
         case TargetPlatform.fuchsia:
         case TargetPlatform.android:
+        case TargetPlatform.ohos:
           return 14;
       }
     }
