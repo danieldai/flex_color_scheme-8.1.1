@@ -397,6 +397,8 @@ class FlexAdaptive with Diagnosticable {
   bool adapt([TargetPlatform? platformOverride, bool? isWebOverride]) {
     if (isWebOverride ?? overrideIsWeb ?? kIsWeb) {
       switch (platformOverride ?? defaultTargetPlatform) {
+        case TargetPlatform.ohos:
+          return androidWeb;
         case TargetPlatform.android:
           return androidWeb;
         case TargetPlatform.fuchsia:
@@ -412,6 +414,8 @@ class FlexAdaptive with Diagnosticable {
       }
     } else {
       switch (platformOverride ?? defaultTargetPlatform) {
+        case TargetPlatform.ohos:
+          return android;
         case TargetPlatform.android:
           return android;
         case TargetPlatform.fuchsia:
